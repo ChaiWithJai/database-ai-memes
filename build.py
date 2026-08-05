@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.error import HTTPError
@@ -20,11 +21,20 @@ COMMUNITIES = ("postgres", "inference-engineering", "ai-labs")
 
 
 def fetch(url: str) -> bytes:
-    request = Request(url, headers={"User-Agent": USER_AGENT})
-    with urlopen(request, timeout=60) as response:
-        if response.status != 200:
-            raise RuntimeError(f"HTTP {response.status}: {url}")
-        return response.read()
+    for attempt in range(8):
+        request = Request(url, headers={"User-Agent": USER_AGENT})
+        try:
+            with urlopen(request, timeout=60) as response:
+                if response.status != 200:
+                    raise RuntimeError(f"HTTP {response.status}: {url}")
+                return response.read()
+        except HTTPError as error:
+            if error.code not in {429, 500, 502, 503, 504} or attempt == 7:
+                raise
+            retry_after = error.headers.get("Retry-After")
+            delay = int(retry_after) if retry_after and retry_after.isdigit() else min(30, 2 ** attempt)
+            time.sleep(delay)
+    raise RuntimeError(f"Unable to fetch: {url}")
 
 
 def image_extension(url: str) -> str:
@@ -61,7 +71,9 @@ def raw_background(format_entry: dict) -> str:
 def render_one(format_entry: dict, community: str) -> Path:
     captions = format_entry["captions"][community]
     output = ROOT / community / f"{format_entry['id']}.png"
-    source_url = custom_render_url(format_entry["image_url"], captions)
+    source_host = urlparse(format_entry["image_url"]).hostname or ""
+    background = format_entry["image_url"] if source_host == "i.imgflip.com" else raw_background(format_entry)
+    source_url = custom_render_url(background, captions)
     try:
         write_download(source_url, output)
     except HTTPError as error:
@@ -97,6 +109,23 @@ def write_sources(formats: list[dict]) -> None:
     (ROOT / "formats" / "sources.json").write_text(
         json.dumps(sources, indent=2) + "\n"
     )
+
+
+def write_catalog(formats: list[dict]) -> None:
+    lines = [
+        "# Format catalog",
+        "",
+        f"{len(formats)} locked formats. Each one has a Postgres, inference-engineering, and AI-lab meme.",
+        "",
+        "| Format | Source | Blank |",
+        "|---|---|---|",
+    ]
+    for entry in formats:
+        local = f"formats/{format_path(entry).name}"
+        lines.append(
+            f"| {entry['name']} | [source]({entry['source_page']}) | [image]({local}) |"
+        )
+    (ROOT / "CATALOG.md").write_text("\n".join(lines) + "\n")
 
 
 def clean_outputs() -> None:
@@ -135,19 +164,16 @@ def main() -> None:
             future.result()
 
     write_sources(formats)
+    write_catalog(formats)
     print(f"Locked {len(formats)} sourced formats.")
 
     if args.formats_only:
         return
 
     clean_outputs()
-    jobs = []
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        for entry in formats:
-            for community in COMMUNITIES:
-                jobs.append(pool.submit(render_one, entry, community))
-        for future in as_completed(jobs):
-            print(future.result().relative_to(ROOT))
+    for entry in formats:
+        for community in COMMUNITIES:
+            print(render_one(entry, community).relative_to(ROOT), flush=True)
 
     print(f"Built {len(formats) * len(COMMUNITIES)} memes from {len(formats)} formats.")
 
