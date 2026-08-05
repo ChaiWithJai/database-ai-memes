@@ -1,0 +1,32 @@
+[
+  {
+    "id": "db",
+    "name": "Distracted Boyfriend",
+    "api": "https://api.memegen.link/templates/db",
+    "blank": "https://api.memegen.link/images/db.jpg"
+  },
+  {
+    "id": "drake",
+    "name": "Drakeposting",
+    "api": "https://api.memegen.link/templates/drake",
+    "blank": "https://api.memegen.link/images/drake.jpg"
+  },
+  {
+    "id": "fine",
+    "name": "This is Fine",
+    "api": "https://api.memegen.link/templates/fine",
+    "blank": "https://api.memegen.link/images/fine.jpg"
+  },
+  {
+    "id": "pigeon",
+    "name": "Is This a Pigeon?",
+    "api": "https://api.memegen.link/templates/pigeon",
+    "blank": "https://api.memegen.link/images/pigeon.jpg"
+  },
+  {
+    "id": "pooh",
+    "name": "Tuxedo Winnie the Pooh",
+    "api": "https://api.memegen.link/templates/pooh",
+    "blank": "https://api.memegen.link/images/pooh.jpg"
+  }
+]
