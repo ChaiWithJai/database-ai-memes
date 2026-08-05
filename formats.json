@@ -1,0 +1,486 @@
+[
+  {
+    "id": "jimothy-the-raccoon",
+    "name": "Jimothy the Raccoon",
+    "source_page": "https://imgflip.com/meme/660519011/Jimothy",
+    "image_url": "https://i.imgflip.com/ax97qb.jpg",
+    "captions": {
+      "postgres": ["A 4 TB HEAP TABLE", "EVERYTHING REMINDS ME OF JIMOTHY"],
+      "inference-engineering": ["A ROUND KV CACHE GRAPH", "EVERYTHING REMINDS ME OF JIMOTHY"],
+      "ai-labs": ["THE LOSS CURVE CURLED UP", "PRAISE JIMOTHY"]
+    }
+  },
+  {
+    "id": "sophie-cunningham-pointing",
+    "name": "Sophie Cunningham Pointing",
+    "source_page": "https://imgflip.com/meme/657173960/Sophie-Cunningham-Pointing",
+    "image_url": "https://i.imgflip.com/4/av9gal.jpg",
+    "captions": {
+      "postgres": ["WHO DISABLED AUTOVACUUM?", "THAT'S YOU"],
+      "inference-engineering": ["WHO BENCHMARKED AT CONCURRENCY ONE?", "THAT'S YOU"],
+      "ai-labs": ["WHO LEAKED THE TEST SET?", "THAT'S YOU"]
+    }
+  },
+  {
+    "id": "erling-haaland-majin-buu",
+    "name": "Erling Haaland Majin Buu / Running Edits",
+    "source_page": "https://knowyourmeme.com/memes/erling-haaland-majin-buu-comparisons",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/057/086/Erling_Haaland_Majin_Buu_meme_banner_image.jpg",
+    "captions": {
+      "postgres": ["ONE JOIN", "TWELVE JOINS"],
+      "inference-engineering": ["ONE GPU", "TENSOR PARALLEL ON EIGHT"],
+      "ai-labs": ["BASE MODEL", "AFTER POST TRAINING"]
+    }
+  },
+  {
+    "id": "pirate-gaster",
+    "name": "Pirate Gaster",
+    "source_page": "https://imgflip.com/meme/658461970/PIRATE-GASTER",
+    "image_url": "https://i.imgflip.com/aw14ia.jpg",
+    "captions": {
+      "postgres": ["REPLICA LAG AT 2 AM", "ABANDON TRANSACTION"],
+      "inference-engineering": ["NCCL TIMEOUT ON THE HORIZON", "ABANDON CLUSTER"],
+      "ai-labs": ["REVIEWERS ASK FOR ABLATIONS", "HOIST THE APPENDIX"]
+    }
+  },
+  {
+    "id": "kwebbelkop-yourrage-laugh",
+    "name": "Kwebbelkop Laughing / YourRAGE Laugh",
+    "source_page": "https://knowyourmeme.com/memes/kwebbelkop-laughing-yourrage-laugh",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/057/048/kwebbelkop_laughing_meme_banner_image.jpg",
+    "captions": {
+      "postgres": ["DROP CASCADE", "IN PRODUCTION"],
+      "inference-engineering": ["WE ONLY MEASURED AVERAGE LATENCY", "THE SRE TEAM"],
+      "ai-labs": ["THE DEMO IS THE EVAL", "THE RESEARCH TEAM"]
+    }
+  },
+  {
+    "id": "hatsune-miku-custody-battle",
+    "name": "Hatsune Miku World Cup Custody Battle",
+    "source_page": "https://knowyourmeme.com/memes/hatsune-miku-world-cup-custody-battle",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/057/106/Screenshot_2026-07-09_154914.png",
+    "captions": {
+      "postgres": ["WHO HAS CUSTODY OF THE PRIMARY?", "THE LAST REGION STANDING"],
+      "inference-engineering": ["WHO HAS CUSTODY OF THE GPU?", "THE HIGHEST PRIORITY QUEUE"],
+      "ai-labs": ["WHO HAS CUSTODY OF THE CHECKPOINT?", "WHOEVER HAS DISK SPACE"]
+    }
+  },
+  {
+    "id": "mbappe-special",
+    "name": "Mbappe Special",
+    "source_page": "https://knowyourmeme.com/memes/mbappe-special",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/057/103/Untitled_(3).jpg",
+    "captions": {
+      "postgres": ["ROWS RETURNED BY THAT FILTER", "THE MBAPPE SPECIAL"],
+      "inference-engineering": ["TOKENS SERVED DURING COLD START", "THE MBAPPE SPECIAL"],
+      "ai-labs": ["SIGNIFICANT RESULTS AFTER CORRECTION", "THE MBAPPE SPECIAL"]
+    }
+  },
+  {
+    "id": "foam-party-girl",
+    "name": "Foam Party Girl",
+    "source_page": "https://knowyourmeme.com/memes/foam-party-girl-aoradj-look-and-bounce-video",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/057/179/lookcover.jpg",
+    "captions": {
+      "postgres": ["ONE MORE MIGRATION", "LOOKING AT ME AT 4:59 PM"],
+      "inference-engineering": ["A BRAND NEW KERNEL", "LOOKING AT ME BEFORE RELEASE"],
+      "ai-labs": ["ONE MORE TRAINING RUN", "LOOKING AT THE COMPUTE BUDGET"]
+    }
+  },
+  {
+    "id": "marc-cucurella-cat",
+    "name": "Marc Cucurella Cat",
+    "source_page": "https://knowyourmeme.com/memes/marc-cucurella-cat",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/057/177/Marc_Cucurella_Cat_Meme_banner_image.jpg",
+    "captions": {
+      "postgres": ["ME WATCHING PG STAT ACTIVITY", "AFTER THE DEPLOY"],
+      "inference-engineering": ["ME WATCHING GPU MEMORY", "DURING PREFILL"],
+      "ai-labs": ["ME WATCHING THE TRAINING RUN", "AFTER STEP 100K"]
+    }
+  },
+  {
+    "id": "gooner-timeline",
+    "name": "Gooner Timeline",
+    "source_page": "https://knowyourmeme.com/memes/gooner-timeline",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/057/192/gtimelinecover.jpg",
+    "captions": {
+      "postgres": ["POSTGRES PERFORMANCE TIMELINE", "INDEX TO CACHE TO VACUUM TO PANIC"],
+      "inference-engineering": ["INFERENCE OPTIMIZATION TIMELINE", "BATCH TO QUANTIZE TO FUSE TO PANIC"],
+      "ai-labs": ["LAB ROADMAP TIMELINE", "SCALE TO TUNE TO EVAL TO PANIC"]
+    }
+  },
+  {
+    "id": "then-vs-now-devolution",
+    "name": "Then vs Now / Devolution",
+    "source_page": "https://imgflip.com/meme/247104371/doge-then-and-now",
+    "image_url": "https://i.imgflip.com/434ayb.jpg",
+    "captions": {
+      "postgres": ["THEN: ONE DATABASE", "NOW: FOURTEEN DATA STORES"],
+      "inference-engineering": ["THEN: MODEL DOT GENERATE", "NOW: A FLEET OF SCHEDULERS"],
+      "ai-labs": ["THEN: ONE HYPOTHESIS", "NOW: A THOUSAND SWEEPS"]
+    }
+  },
+  {
+    "id": "frog-butt",
+    "name": "Frog Butt / Phrog Butt",
+    "source_page": "https://knowyourmeme.com/memes/frog-butt",
+    "image_url": "https://i.kym-cdn.com/entries/icons/original/000/055/464/frog_b.jpg",
+    "captions": {
+      "postgres": ["YOUR CONNECTION POOL", "AFTER SERVERLESS TRAFFIC"],
+      "inference-engineering": ["THE KV CACHE", "AFTER ONE LONG CONTEXT REQUEST"],
+      "ai-labs": ["THE COMPUTE BUDGET", "AFTER THE FIRST ABLATION"]
+    }
+  },
+  {
+    "id": "bruno-white-puppy",
+    "name": "Bruno White Puppy",
+    "source_page": "https://meme.com/memes/bruno-white-puppy",
+    "image_url": "https://cdn-v2.meme.com/memes/bruno-white-puppy/bruno-white-puppy-gallery-01.webp",
+    "captions": {
+      "postgres": ["WHEN SOMEONE SAYS POSTGRES DOES NOT SCALE", "THE DBA"],
+      "inference-engineering": ["WHEN SOMEONE REPORTS ONLY AVERAGE LATENCY", "THE PERF ENGINEER"],
+      "ai-labs": ["WHEN THE PAPER HAS NO BASELINE", "REVIEWER TWO"]
+    }
+  },
+  {
+    "id": "son-anthony-mackie",
+    "name": "Son Crying Emoji",
+    "source_page": "https://knowyourmeme.com/photos/3171668-son-%F0%9F%98%AD%F0%9F%98%AD%F0%9F%98%AD%F0%9F%98%AD%F0%9F%98%AD-son-meme",
+    "image_url": "https://i.kym-cdn.com/photos/images/original/003/171/668/124.png",
+    "captions": {
+      "postgres": ["YOU RAN DELETE WITHOUT WHERE", "SON"],
+      "inference-engineering": ["YOU CALLED ONE REQUEST A BENCHMARK", "SON"],
+      "ai-labs": ["YOU TUNED ON THE TEST SET", "SON"]
+    }
+  },
+  {
+    "id": "drake-hotline-bling",
+    "name": "Drake Hotline Bling",
+    "source_page": "https://imgflip.com/meme/Drake-Hotline-Bling",
+    "image_url": "https://i.imgflip.com/30b1gx.jpg",
+    "captions": {
+      "postgres": ["ADDING ANOTHER INDEX", "READING EXPLAIN ANALYZE FIRST"],
+      "inference-engineering": ["TOKENS PER SECOND ALONE", "P99 AT TARGET CONCURRENCY"],
+      "ai-labs": ["WRITE THE EVAL LATER", "DEFINE SUCCESS BEFORE TRAINING"]
+    }
+  },
+  {
+    "id": "distracted-boyfriend",
+    "name": "Distracted Boyfriend",
+    "source_page": "https://imgflip.com/meme/Distracted-Boyfriend",
+    "image_url": "https://i.imgflip.com/1ur9b0.jpg",
+    "captions": {
+      "postgres": ["ME IGNORING THE QUERY PLAN", "FOR ONE MORE INDEX"],
+      "inference-engineering": ["ME IGNORING THE SERVING SLO", "FOR A NEW QUANT PAPER"],
+      "ai-labs": ["ME IGNORING THE BASELINE", "FOR A BIGGER MODEL"]
+    }
+  },
+  {
+    "id": "two-buttons",
+    "name": "Two Buttons",
+    "source_page": "https://imgflip.com/meme/Two-Buttons",
+    "image_url": "https://i.imgflip.com/1g8my4.jpg",
+    "captions": {
+      "postgres": ["ADD AN INDEX", "INCREASE WORK MEM"],
+      "inference-engineering": ["BATCH MORE", "REDUCE TAIL LATENCY"],
+      "ai-labs": ["SHIP THE PAPER", "RUN ONE MORE ABLATION"]
+    }
+  },
+  {
+    "id": "homer-bushes",
+    "name": "Homer Simpson Disappears Into Bushes",
+    "source_page": "https://imgflip.com/meme/171219241/Homer-disappears-into-bush",
+    "image_url": "https://i.imgflip.com/151cjr.jpg",
+    "captions": {
+      "postgres": ["ME AFTER SAYING ZERO DOWNTIME", "WHEN THE DEPLOY STARTS"],
+      "inference-engineering": ["ME AFTER PROMISING LINEAR SCALING", "AT CONCURRENCY 256"],
+      "ai-labs": ["ME AFTER CLAIMING SOTA", "WHEN THE BASELINE RUNS"]
+    }
+  },
+  {
+    "id": "monkey-puppet-side-eye",
+    "name": "Monkey Puppet Side Eye",
+    "source_page": "https://imgflip.com/meme/Monkey-Puppet",
+    "image_url": "https://i.imgflip.com/2gnnjh.jpg",
+    "captions": {
+      "postgres": ["WHO RAN VACUUM FULL?", "ME"],
+      "inference-engineering": ["WHO ENABLED EAGER MODE?", "ME"],
+      "ai-labs": ["WHO CHANGED THE SEED?", "ME"]
+    }
+  },
+  {
+    "id": "confused-math-lady",
+    "name": "Confused Math Lady",
+    "source_page": "https://imgflip.com/meme/80996545/Math-ladyConfused-lady",
+    "image_url": "https://i.imgflip.com/1c81c1.jpg",
+    "captions": {
+      "postgres": ["ESTIMATING ROWS", "WITH STALE STATISTICS"],
+      "inference-engineering": ["ESTIMATING VRAM", "WITH VARIABLE SEQUENCE LENGTHS"],
+      "ai-labs": ["COUNTING SIGNIFICANT RESULTS", "AFTER TWENTY SWEEPS"]
+    }
+  },
+  {
+    "id": "grus-plan",
+    "name": "Gru's Plan",
+    "source_page": "https://imgflip.com/meme/Grus-Plan",
+    "image_url": "https://i.imgflip.com/26jxvz.jpg",
+    "captions": {
+      "postgres": ["STEP ONE: ADD A REPLICA", "STEP FOUR: REPLICA LAG"],
+      "inference-engineering": ["STEP ONE: DOUBLE THE BATCH", "STEP FOUR: OOM"],
+      "ai-labs": ["STEP ONE: SCALE THE MODEL", "STEP FOUR: NO EVAL BUDGET"]
+    }
+  },
+  {
+    "id": "this-is-fine",
+    "name": "This Is Fine",
+    "source_page": "https://imgflip.com/meme/This-Is-Fine",
+    "image_url": "https://i.imgflip.com/wxica.jpg",
+    "captions": {
+      "postgres": ["AUTOVACUUM IS OFF", "THE TABLE IS ONLY 2 TB"],
+      "inference-engineering": ["GPU UTILIZATION IS 99 PERCENT", "TTFT IS ALSO 99 SECONDS"],
+      "ai-labs": ["THE LOSS CURVE IS SMOOTH", "THE DATA LICENSE IS A MYSTERY"]
+    }
+  },
+  {
+    "id": "gigachad",
+    "name": "Gigachad",
+    "source_page": "https://imgflip.com/meme/190327839/Giga-Chad",
+    "image_url": "https://i.imgflip.com/35bdwf.jpg",
+    "captions": {
+      "postgres": ["USES TRANSACTIONS", "READS THE QUERY PLAN"],
+      "inference-engineering": ["PROFILES FIRST", "OPTIMIZES THE BOTTLENECK"],
+      "ai-labs": ["PUBLISHES NEGATIVE RESULTS", "RELEASES THE EVALS"]
+    }
+  },
+  {
+    "id": "stonks",
+    "name": "Stonks Man",
+    "source_page": "https://imgflip.com/meme/193286698/Empty-Stonks",
+    "image_url": "https://i.imgflip.com/4/372syy.jpg",
+    "captions": {
+      "postgres": ["QUERY TIME DOWN 2 MS", "DATABASE COST UP 4X"],
+      "inference-engineering": ["THROUGHPUT UP 3 PERCENT", "GPU COUNT UP 2X"],
+      "ai-labs": ["BENCHMARK UP 0.1", "COMPUTE UP 10X"]
+    }
+  },
+  {
+    "id": "soyjak-pointing",
+    "name": "Soyjak Pointing",
+    "source_page": "https://imgflip.com/meme/322540291/Soyjak-Pointing",
+    "image_url": "https://i.imgflip.com/4/5c15oj.jpg",
+    "captions": {
+      "postgres": ["LOOK IT USES JSONB", "FOR EVERY COLUMN"],
+      "inference-engineering": ["LOOK IT HAS SPECULATIVE DECODING", "AT BATCH ONE"],
+      "ai-labs": ["LOOK IT BEATS THE BASELINE", "ON ONE TASK"]
+    }
+  },
+  {
+    "id": "elmo-rising-fire",
+    "name": "Elmo Rising from Fire",
+    "source_page": "https://imgflip.com/meme/409953988/Elmo-Rise",
+    "image_url": "https://i.imgflip.com/6s2qis.jpg",
+    "captions": {
+      "postgres": ["THE MIGRATION PASSED STAGING", "PRODUCTION LOCK QUEUE"],
+      "inference-engineering": ["THE KERNEL PASSED UNIT TESTS", "PRODUCTION SHAPES"],
+      "ai-labs": ["THE RUN PASSED SMOKE TESTS", "FULL SCALE TRAINING"]
+    }
+  },
+  {
+    "id": "scared-speed",
+    "name": "Scared Speed",
+    "source_page": "https://imgflip.com/meme/630680758/Speed-Horrified",
+    "image_url": "https://i.imgflip.com/4/afhody.jpg",
+    "captions": {
+      "postgres": ["THE DBA OPENING PG STAT ACTIVITY", "AFTER BLACK FRIDAY"],
+      "inference-engineering": ["THE ENGINEER OPENING NSYS", "AFTER THE LATENCY REGRESSION"],
+      "ai-labs": ["THE RESEARCHER OPENING THE DATASET", "AFTER TRAINING"]
+    }
+  },
+  {
+    "id": "spongebob-sitting-alone",
+    "name": "SpongeBob Sitting Alone",
+    "source_page": "https://imgflip.com/meme/8504436/Spongebob-Coffee",
+    "image_url": "https://i.imgflip.com/52a2c.jpg",
+    "captions": {
+      "postgres": ["ME WAITING FOR VACUUM", "TO FINISH"],
+      "inference-engineering": ["ME WAITING FOR THE MODEL", "TO LOAD"],
+      "ai-labs": ["ME WAITING FOR REVIEWER TWO", "TO RESPOND"]
+    }
+  },
+  {
+    "id": "surprised-pikachu",
+    "name": "Surprised Pikachu",
+    "source_page": "https://imgflip.com/meme/Surprised-Pikachu",
+    "image_url": "https://i.imgflip.com/2kbn1e.jpg",
+    "captions": {
+      "postgres": ["RAN SELECT STAR ON 4 TB", "DATABASE IS SLOW"],
+      "inference-engineering": ["USED MAX CONTEXT FOR EVERY REQUEST", "KV CACHE IS FULL"],
+      "ai-labs": ["TUNED ON THE TEST SET", "RESULTS DO NOT REPLICATE"]
+    }
+  },
+  {
+    "id": "woman-yelling-cat",
+    "name": "Woman Yelling at a Cat",
+    "source_page": "https://imgflip.com/meme/Woman-Yelling-At-Cat",
+    "image_url": "https://i.imgflip.com/345v97.jpg",
+    "captions": {
+      "postgres": ["APP TEAM: POSTGRES IS SLOW", "DBA: YOUR QUERY HAS NO WHERE"],
+      "inference-engineering": ["PRODUCT: THE MODEL IS SLOW", "ENGINEER: YOUR PROMPT IS 100K TOKENS"],
+      "ai-labs": ["AUTHOR: THE BASELINE IS UNFAIR", "REVIEWER: RUN IT ANYWAY"]
+    }
+  },
+  {
+    "id": "galaxy-brain",
+    "name": "Expanding Brain / Galaxy Brain",
+    "source_page": "https://imgflip.com/meme/159807519/Galaxy-Brain-3-brains",
+    "image_url": "https://i.imgflip.com/2n589r.jpg",
+    "captions": {
+      "postgres": ["ADD MORE RAM", "FIX THE N PLUS ONE QUERY"],
+      "inference-engineering": ["ADD MORE GPUS", "CHOOSE THE RIGHT MODEL"],
+      "ai-labs": ["SCALE THE MODEL", "ASK A FALSIFIABLE QUESTION"]
+    }
+  },
+  {
+    "id": "change-my-mind",
+    "name": "Change My Mind",
+    "source_page": "https://imgflip.com/meme/Change-My-Mind",
+    "image_url": "https://i.imgflip.com/24y43o.jpg",
+    "captions": {
+      "postgres": ["YOUR BACKUP IS NOT REAL", "UNTIL YOU RESTORE IT"],
+      "inference-engineering": ["A BENCHMARK WITHOUT CONCURRENCY", "IS A DEMO"],
+      "ai-labs": ["AN EVAL WITHOUT A FAILURE MODE", "IS MARKETING"]
+    }
+  },
+  {
+    "id": "is-this-a-pigeon",
+    "name": "Is This a Pigeon?",
+    "source_page": "https://imgflip.com/meme/Is-This-A-Pigeon",
+    "image_url": "https://i.imgflip.com/1o00in.jpg",
+    "captions": {
+      "postgres": ["A 200 MS QUERY IN STAGING", "IS THIS PRODUCTION READY?"],
+      "inference-engineering": ["ONE FAST LOCALHOST RUN", "IS THIS A BENCHMARK?"],
+      "ai-labs": ["A MODEL THAT PASSED THE DEMO", "IS THIS DEPLOYMENT READY?"]
+    }
+  },
+  {
+    "id": "tuxedo-winnie-pooh",
+    "name": "Tuxedo Winnie the Pooh",
+    "source_page": "https://imgflip.com/meme/Tuxedo-Winnie-The-Pooh",
+    "image_url": "https://i.imgflip.com/4/2ybua0.jpg",
+    "captions": {
+      "postgres": ["ADD ANOTHER INDEX", "FIX THE QUERY"],
+      "inference-engineering": ["MORE GPUS", "PROFILE THE WORKLOAD"],
+      "ai-labs": ["BIGGER MODEL", "A FALSIFIABLE HYPOTHESIS"]
+    }
+  },
+  {
+    "id": "batman-slapping-robin",
+    "name": "Batman Slapping Robin",
+    "source_page": "https://imgflip.com/meme/Batman-Slapping-Robin",
+    "image_url": "https://i.imgflip.com/9ehk.jpg",
+    "captions": {
+      "postgres": ["JUST SHARD IT", "READ THE QUERY PLAN FIRST"],
+      "inference-engineering": ["JUST ADD GPUS", "PROFILE IT FIRST"],
+      "ai-labs": ["JUST SCALE IT", "DEFINE THE EVAL FIRST"]
+    }
+  },
+  {
+    "id": "spiderman-pointing",
+    "name": "Spider-Man Pointing",
+    "source_page": "https://imgflip.com/meme/110133729/spiderman-pointing-at-spiderman",
+    "image_url": "https://i.imgflip.com/1tkjq9.jpg",
+    "captions": {
+      "postgres": ["APP RETRY", "DATABASE RETRY"],
+      "inference-engineering": ["CLIENT QUEUE", "SERVER QUEUE"],
+      "ai-labs": ["TRAIN CONTAMINATION", "TEST CONTAMINATION"]
+    }
+  },
+  {
+    "id": "sad-pablo-escobar",
+    "name": "Sad Pablo Escobar",
+    "source_page": "https://imgflip.com/meme/Sad-Pablo-Escobar",
+    "image_url": "https://i.imgflip.com/1c1uej.jpg",
+    "captions": {
+      "postgres": ["WAITING FOR THE LOCK", "WITH NO TIMEOUT"],
+      "inference-engineering": ["WAITING FOR A GPU", "IN THE SHARED CLUSTER"],
+      "ai-labs": ["WAITING FOR THE ABLATION", "THAT STARTED FRIDAY"]
+    }
+  },
+  {
+    "id": "thinking-other-women",
+    "name": "I Bet He's Thinking About Other Women",
+    "source_page": "https://imgflip.com/meme/I-Bet-Hes-Thinking-About-Other-Women",
+    "image_url": "https://i.imgflip.com/1tl71a.jpg",
+    "captions": {
+      "postgres": ["HE IS THINKING ABOUT OTHER DATABASES", "NO I AM THINKING ABOUT VACUUM BLOAT"],
+      "inference-engineering": ["HE IS THINKING ABOUT OTHER MODELS", "NO I AM THINKING ABOUT P99"],
+      "ai-labs": ["HE IS THINKING ABOUT OTHER LABS", "NO I AM THINKING ABOUT DATA LEAKAGE"]
+    }
+  },
+  {
+    "id": "am-i-a-joke",
+    "name": "Am I a Joke to You?",
+    "source_page": "https://imgflip.com/meme/156387628/am-I-a-joke-to-you",
+    "image_url": "https://i.imgflip.com/2l3xgs.jpg",
+    "captions": {
+      "postgres": ["THE READ REPLICA", "AM I A JOKE TO YOU?"],
+      "inference-engineering": ["THE CPU FALLBACK", "AM I A JOKE TO YOU?"],
+      "ai-labs": ["THE HELD OUT SET", "AM I A JOKE TO YOU?"]
+    }
+  },
+  {
+    "id": "cheems-doge",
+    "name": "Cheems / Doge Variants",
+    "source_page": "https://imgflip.com/meme/Buff-Doge-vs-Cheems",
+    "image_url": "https://i.imgflip.com/4/43a45p.jpg",
+    "captions": {
+      "postgres": ["POSTGRES IN THE DESIGN DOC", "POSTGRES AFTER TEN YEARS OF SCOPE CREEP"],
+      "inference-engineering": ["THE MODEL IN THE PAPER", "THE MODEL IN PRODUCTION"],
+      "ai-labs": ["THE CLAIM IN THE ABSTRACT", "THE CLAIM AFTER PEER REVIEW"]
+    }
+  },
+  {
+    "id": "copium",
+    "name": "Copium",
+    "source_page": "https://imgflip.com/meme/270808341/Pepe-Copium",
+    "image_url": "https://i.imgflip.com/4/4h8d1x.jpg",
+    "captions": {
+      "postgres": ["THE INDEX WILL FIX IT", "NO EXPLAIN NEEDED"],
+      "inference-engineering": ["THE NEXT DRIVER WILL FIX IT", "NO PROFILE NEEDED"],
+      "ai-labs": ["THE NEXT SEED WILL WORK", "NO ERROR BARS NEEDED"]
+    }
+  },
+  {
+    "id": "hide-the-pain-harold",
+    "name": "Hide the Pain Harold",
+    "source_page": "https://imgflip.com/meme/Hide-the-Pain-Harold",
+    "image_url": "https://i.imgflip.com/gk5el.jpg",
+    "captions": {
+      "postgres": ["THE MIGRATION IS ONLINE", "IT ONLY LOCKS FOR A SECOND"],
+      "inference-engineering": ["THE DEPLOY IS ZERO DOWNTIME", "THE MODEL LOADS IN FOUR MINUTES"],
+      "ai-labs": ["THE RESULT IS ROBUST", "ON THREE SEEDS"]
+    }
+  },
+  {
+    "id": "pov-you-just",
+    "name": "POV: You Just...",
+    "source_page": "https://imgflip.com/meme/297585333/Pepe-Punch",
+    "image_url": "https://i.imgflip.com/4x6ab9.jpg",
+    "captions": {
+      "postgres": ["POV: YOU JUST RAN DELETE", "WITHOUT A WHERE CLAUSE"],
+      "inference-engineering": ["POV: YOU JUST ENABLED EAGER MODE", "IN PRODUCTION"],
+      "ai-labs": ["POV: YOU JUST OVERWROTE", "THE BEST CHECKPOINT"]
+    }
+  },
+  {
+    "id": "ai-vs-human",
+    "name": "AI vs. Human Comparisons",
+    "source_page": "https://imgflip.com/meme/484120269/Humans-vs-Machines",
+    "image_url": "https://i.imgflip.com/4/808dl9.jpg",
+    "captions": {
+      "postgres": ["AI WROTE THE SQL", "A HUMAN READ THE QUERY PLAN"],
+      "inference-engineering": ["AI PICKED THE SERVING FLAGS", "A HUMAN RAN THE BENCHMARK"],
+      "ai-labs": ["AI WROTE THE ABSTRACT", "A HUMAN CHECKED THE CLAIMS"]
+    }
+  }
+]

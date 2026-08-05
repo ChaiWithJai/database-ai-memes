@@ -37,6 +37,6 @@ python3 build.py
 
 That is it. No account, API key, package install, or image editor needed.
 
-Templates and finished images come from the [Memegen.link API](https://memegen.link/). Meme definitions live in [`memes.json`](memes.json); API source details are written to [`formats/sources.json`](formats/sources.json).
+Templates and finished images come through the [Memegen.link API](https://memegen.link/). The locked catalog and captions live in [`formats.json`](formats.json); source details are written to [`formats/sources.json`](formats/sources.json).
 
 Third-party template artwork belongs to its respective rights holders. The repository license covers only the code and original captions.
